@@ -1,0 +1,14 @@
+ultralytics>=8.0.0
+opencv-python
+numpy
+pyyaml
+matplotlib
+pandas
+tqdm
+albumentations
+shapely
+scikit-learn
+pycocotools
+streamlit
+requests
+torch
